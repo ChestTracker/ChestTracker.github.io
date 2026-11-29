@@ -1,8 +1,8 @@
 {
-    "version":  "2.15.9",
+    "version":  "2.15.10",
     "url":  "https://chesttracker.github.io/update/ChestTracker.exe",
-    "sha256":  "990c1b6c53d30c2bc6a30683b9a8af00bc907f6f2e25cfc79d21203f80e16951",
+    "sha256":  "b483fa2f194dbf695f918116bfd29c4880e2d28a3d615211ae7a611963a874f3",
     "setupUrl":  "https://chesttracker.github.io/update/ChestTracker-Update.exe",
-    "setupSha256":  "f3300e1ffbab7ffa94f0378a3b79cb6e09a63e703120c136f94945e95f47841d",
-    "notes":  "- Discord status back to a Watching card (a second Playing card is hidden by Discord), with In Lobby or In Match, chest count, image and buttons"
+    "setupSha256":  "a7d1af506266db8849dd56f715e457b69d57850f46dc6f5f6a21713b75d5f3b8",
+    "notes":  "- The boost banner and countdown now follow the strongest active boost, so a Treasure Hour is shown even during Golden Week\n- Updated Treasure Hour calendar with Golden Week and season end"
 }
