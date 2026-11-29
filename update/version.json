@@ -1,8 +1,8 @@
 {
-    "version":  "2.15.12",
+    "version":  "2.15.13",
     "url":  "https://chesttracker.github.io/update/ChestTracker.exe",
-    "sha256":  "1af8342d37afdbad90d8fb604924b9a3f45b057e13d0938b8c0df0f9aa0d0008",
+    "sha256":  "417529c438e07a1a85573693d57ce5b4253fdecd9e30dcbe47bc3089466c7a94",
     "setupUrl":  "https://chesttracker.github.io/update/ChestTracker-Update.exe",
-    "setupSha256":  "b5788390be6b372b57fb7a28f40498f54a7d8eb3f8ade62e64a31f627b576c27",
-    "notes":  "- Golden Week card on Weekly rewards now shows pictures, with this week new items\n- Week 5 rewards are found even though Epic added them early\n- New Golden Week card on Weekly rewards: the items of weeks 1 to 4 that return in the chests until 5 Dec\n- The boost banner and countdown follow the strongest active boost"
+    "setupSha256":  "7dd437e1801cace00f17dd74b2f024356f6a960d33e6829528e88fd02673a95d",
+    "notes":  "- Golden Week card: click any item you got to tick it, with a found count for every group and in total\n- Golden Week card on Weekly rewards now shows pictures, with this week new items\n- Week 5 rewards are found even though Epic added them early\n- New Golden Week card on Weekly rewards: the items of weeks 1 to 4 that return in the chests until 5 Dec\n- The boost banner and countdown follow the strongest active boost"
 }
