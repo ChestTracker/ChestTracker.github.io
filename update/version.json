@@ -1,8 +1,8 @@
 {
-    "version":  "2.15.14",
+    "version":  "3.0.0",
     "url":  "https://chesttracker.github.io/update/ChestTracker.exe",
-    "sha256":  "db17bd7cb3ef573096f159fe9acef3bf49a0f0f371224b31946671e08ae993aa",
+    "sha256":  "b506319ba1a5b7a6553010c6817b91415db52a402b663f960e47a0a9ac6319b8",
     "setupUrl":  "https://chesttracker.github.io/update/ChestTracker-Update.exe",
-    "setupSha256":  "49c82e3d829b4a387de235b4f734635fd63ab79ae553f15645fe776bdf4d3ae3",
-    "notes":  "- Golden Week odds now count only the items you still miss: tick an item and your chance for that category drops accordingly\n- Golden Week card: click any item you got to tick it, with a found count for every group and in total\n- Golden Week card on Weekly rewards now shows pictures, with this week new items\n- Week 5 rewards are found even though Epic added them early\n- New Golden Week card on Weekly rewards: the items of weeks 1 to 4 that return in the chests until 5 Dec\n- The boost banner and countdown follow the strongest active boost"
+    "setupSha256":  "cfffeeeab70c1b3ffe243ebdbcedd087f556219dc55a113bfc5d6a75ea240b3c",
+    "notes":  "- ChestTracker is now only a chest counter: rewards, Treasure Hour, plans, Discord status and statistics are gone, and it no longer starts with Windows or stays in the background\n- It opens from the Start menu and closes with its window"
 }
